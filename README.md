@@ -1,48 +1,23 @@
-# 邓羽丰的个人网站
+# DEYIF · 邓羽丰的个人网站
 
-这是一个个人展示网站，用于展示个人信息、作品和项目，同时提供与各个平台个人主页的链接。
+基于 **Vite + React + TypeScript + Tailwind CSS + Framer Motion** 重构的现代 Bento 风格个人主页，支持深浅双主题切换、中英双语切换、在线子路径项目导航及 Markdown 随笔/年度总结。
 
 访问地址：[https://deyif.github.io/](https://deyif.github.io/)
 
-## 功能特点
+## 内容编辑速查
 
-- 响应式设计，适配不同设备
-- 个人信息展示
-- 项目作品集展示
-- 专业技能展示
-- 教育背景展示
-- 获奖情况展示
-- 社交媒体和团队主页链接
+- **个人简介 / 履历 / 技能 / 荣誉**：编辑 [`src/data/profile.ts`](src/data/profile.ts)
+- **挂载子路径的在线应用（如 `/T-Soldier-Reborn/`）**：编辑 [`src/data/subpathApps.ts`](src/data/subpathApps.ts)
+- **精选 GitHub 项目列表**：编辑 [`src/data/projects.ts`](src/data/projects.ts)
+- **业余爱好 Bento 卡片**：编辑 [`src/data/hobbies.ts`](src/data/hobbies.ts)
+- **随笔与年度总结**：在 [`src/content/posts/`](src/content/posts/) 下新增 `.md` 文件即可自动发布
 
-## 技术栈
+## 本地开发与部署
 
-- HTML5
-- CSS3
-- JavaScript
-- Font Awesome 图标
-
-## 开发指南
-
-1. 克隆仓库
-```
-git clone https://github.com/DEYIF/deyif.github.io.git
+```bash
+npm install
+npm run dev
+npm run build
 ```
 
-2. 进入项目目录
-```
-cd deyif.github.io
-```
-
-3. 使用浏览器打开index.html预览
-
-## 部署方式
-
-该网站使用GitHub Pages自动部署。将代码推送到主分支后，网站将自动更新。
-
-## 后续规划
-
-- 添加多语言支持
-- 集成访问统计功能
-- 添加作品集展示页面
-- 优化移动端体验
-- 考虑增加简单的博客功能
+推送至 `main` 分支后，`.github/workflows/deploy.yml` 会自动构建并部署到 GitHub Pages。

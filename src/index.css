@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  ::selection {
+    background-color: rgba(16, 185, 129, 0.25);
+  }
+}
+
+/* Custom subtle dot grid background */
+.bg-grid-pattern {
+  background-image: radial-gradient(rgba(113, 113, 122, 0.16) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.dark .bg-grid-pattern {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Markdown Prose Styling */
+.prose-bento {
+  @apply text-zinc-700 dark:text-zinc-300 leading-relaxed text-[15px] sm:text-base;
+}
+
+.prose-bento h1 {
+  @apply text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900 dark:text-zinc-50 mt-6 mb-4;
+}
+
+.prose-bento h2 {
+  @apply text-xl sm:text-2xl font-semibold tracking-tight text-zinc-900 dark:text-zinc-100 mt-8 mb-3 pb-2 border-b border-zinc-200/80 dark:border-zinc-800/80;
+}
+
+.prose-bento h3 {
+  @apply text-lg font-semibold text-zinc-900 dark:text-zinc-100 mt-6 mb-2;
+}
+
+.prose-bento p {
+  @apply my-3.5;
+}
+
+.prose-bento ul {
+  @apply list-disc pl-6 my-3 space-y-1.5;
+}
+
+.prose-bento ol {
+  @apply list-decimal pl-6 my-3 space-y-1.5;
+}
+
+.prose-bento blockquote {
+  @apply border-l-4 border-emerald-500/70 bg-emerald-500/5 dark:bg-emerald-500/10 px-4 py-2.5 my-4 rounded-r-xl text-zinc-700 dark:text-zinc-300 italic;
+}
+
+.prose-bento code {
+  @apply font-mono text-[13px] px-1.5 py-0.5 rounded-md bg-zinc-100 dark:bg-zinc-800/90 text-emerald-700 dark:text-emerald-300;
+}
+
+.prose-bento pre {
+  @apply font-mono text-xs sm:text-[13px] p-4 rounded-xl bg-zinc-900 text-zinc-100 dark:bg-zinc-950 border border-zinc-800 overflow-x-auto my-4;
+}
+
+.prose-bento pre code {
+  @apply bg-transparent text-inherit p-0;
+}
+
+.prose-bento a {
+  @apply text-emerald-600 dark:text-emerald-400 underline underline-offset-4 hover:opacity-80;
+}
+
+.prose-bento table {
+  @apply w-full text-sm border-collapse my-4 overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-800;
+}
+
+.prose-bento th {
+  @apply bg-zinc-100/80 dark:bg-zinc-800/80 text-left font-semibold px-3 py-2 border-b border-zinc-200 dark:border-zinc-800;
+}
+
+.prose-bento td {
+  @apply px-3 py-2 border-b border-zinc-200/60 dark:border-zinc-800/60;
+}
+
+.prose-bento hr {
+  @apply my-6 border-zinc-200 dark:border-zinc-800;
+}
