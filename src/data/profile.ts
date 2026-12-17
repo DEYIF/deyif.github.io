@@ -38,23 +38,22 @@ export const PROFILE = {
   name: { zh: '邓羽丰', en: 'Yufeng Deng' },
   handle: 'DEYIF',
   avatar: '/img/avatar.jpg',
-  wechatQr: '/img/wechat-qr.jpg',
-  wechatName: { zh: '微信交流 / 公众号', en: 'WeChat / Official Account' },
-  location: { zh: '中国 · 探索与创造中', en: 'China · Building & Exploring' },
+  wechatQr: '/img/wechat-personal-qr.jpg',
+  wechatName: { zh: '个人微信', en: 'Personal WeChat Account' },
+  location: { zh: '中国 · 广东 · 深圳 / 东莞', en: 'China · Guangdong · Shenzhen / Dongguan' },
   status: {
     zh: '正在打磨 AI Agent、交互网页与独立小游戏',
     en: 'Crafting AI Agents, Interactive Web & Indie Games',
   },
   roleHeadline: {
-    zh: 'AI 应用工程师 · 生物医学工程背景 · 独立游戏与创意开发者',
-    en: 'AI Engineer · Biomedical Engineering · Indie Game & Creative Maker',
+    zh: 'AI 算法 & 应用工程师 · 生物医学工程背景 · 独立游戏与创意开发者',
+    en: 'AI Algorithm & Application Engineer · Biomedical Engineering · Indie Game & Creative Maker',
   },
   bio: {
     zh: '游走于 AI 智能体系统、医学影像分割与交互式 Web 体验之间。喜欢把天马行空的想法落地成真正能用、能玩、好看的作品——从 2022 年用 C++/Qt 手搓第一款 2D 塞尔达风小游戏，到如今用 Three.js 重构 3D 黏土箱庭世界。',
     en: 'Working at the intersection of AI agent systems, medical image segmentation, and tactile web experiences. I love turning ideas into things people can actually use and play—from hand-coding my first 2D Zelda-like game in C++/Qt in 2022 to rebuilding it as a 3D clay diorama in Three.js.',
   },
-  // TODO: 替换为你的真实联系邮箱
-  email: 'hello@deyif.dev',
+  email: 'deyif163@outlook.com',
   links: {
     github: 'https://github.com/DEYIF',
     bilibili: 'https://space.bilibili.com/456201605',
@@ -78,21 +77,21 @@ export const PROFILE = {
 };
 
 export const TIMELINE_ITEMS: TimelineItem[] = [
-  // TODO: 替换为你的真实工作/实习履历
+  // 华为
   {
     id: 'work-current',
     type: 'work',
-    period: '2025.07 — Present',
-    isTemplate: true,
+    period: '2026.09 — Present',
+    isTemplate: false,
     role: {
-      zh: 'AI 应用与系统开发工程师（示例模板 · 待填写）',
-      en: 'AI Application & Systems Engineer (Template · Editable)',
+      zh: 'AI 算法与应用工程师',
+      en: 'AI Algorithm & Application Engineer',
     },
     organization: {
-      zh: '请填写你的当前公司 / 团队名称',
-      en: 'Your Company / Team Name',
+      zh: '华为技术有限公司 / 云核心网技术规划部',
+      en: 'HUAWEI Technologies / Cloud Core Network Technology Planning',
     },
-    location: { zh: '上海 / 远程', en: 'Shanghai / Remote' },
+    location: { zh: '中国 · 广东 · 东莞', en: 'China · Guangdong · Dongguan' },
     summary: {
       zh: '负责主动式 AI Agent 架构探索、多工具调度与自动化工作流落地，构建面向个人与业务场景的智能体产品。',
       en: 'Designing proactive AI agent workflows, tool orchestration, and end-to-end interactive web interfaces.',
@@ -109,21 +108,83 @@ export const TIMELINE_ITEMS: TimelineItem[] = [
     ],
     tags: ['AI Agents', 'Python', 'TypeScript', 'React', 'LLM'],
   },
-  // TODO: 如需增加实习或过往工作经历，复制上方对象即可
+  {
+    id: 'work-internship',
+    type: 'work',
+    period: '2025.06 — 2025.08',
+    isTemplate: false,
+    role: {
+      zh: '图像算法工程师',
+      en: 'Image Algorithm Engineer',
+    },
+    // 华大
+    organization: {
+      zh: '华大基因生命科学研究院 / 图像算法组',
+      en: 'BGI Life Sciences / Image Algorithm Group',
+    },
+    location: { zh: '中国 · 广东 · 深圳', en: 'China · Guangdong · Shenzhen' },
+    summary: {
+      zh: '负责主动式 AI Agent 架构探索、多工具调度与自动化工作流落地，构建面向个人与业务场景的智能体产品。',
+      en: 'Designing proactive AI agent workflows, tool orchestration, and end-to-end interactive web interfaces.',
+    },
+    highlights: [
+      {
+        zh: '主导/参与多智能体编排、事件记忆与定时触发系统（参考 dsh-kairos 等探索项目）',
+        en: 'Built agent systems with event memory, proactive reminders, and structured tool execution.',
+      },
+      {
+        zh: '结合现代前端与轻量工程架构，打通从模型推理到可视化交互的完整链路',
+        en: 'Delivered responsive full-stack interfaces connecting LLM capabilities with real user workflows.',
+      },
+    ],
+    tags: ['AI Agents', 'Python', 'TypeScript', 'React', 'LLM'],
+  },
+  // TODO: 研究生
   {
     id: 'edu-master',
     type: 'education',
-    period: '2022 — 2025',
-    isTemplate: true,
+    period: '2024 — 2026',
+    isTemplate: false,
+    role: {
+      zh: '医学工程 / 医学影像与信号处理方向',
+      en: 'Medical Engineering · Medical AI & Biosignals (Template)',
+    },
+    organization: {
+      zh: '瑞典皇家理工学院 / 医学影像系',
+      en: 'KTH Royal Institute of Technology / Department of Medical Imaging, CBH',
+    },
+    location: { zh: '瑞典 · 斯德哥尔摩', en: 'Sweden · Stockholm' },
+    summary: {
+      zh: '围绕超声病灶分割（SAM / SAM2 微调适配）、多导联生理信号自动睡眠分期及眼电信号（EOG）人机交互展开研究与竞赛实践。',
+      en: 'Focused on ultrasound lesion segmentation (SAM/SAM2 adaptation), physiological sleep scoring, and EOG-based HCI.',
+    },
+    highlights: [
+      {
+        zh: '完成乳腺超声病灶分割模型跨域适配课题（BUS-Lesion-Seg / SAM2-Adapter）',
+        en: 'Adapted foundation vision models for breast ultrasound lesion segmentation (BUS-Lesion-Seg).',
+      },
+      {
+        zh: '带队参与 BME 2024 全国大学生生物医学工程创新设计竞赛，实现 EOG 眼电控制鼠标交互系统',
+        en: 'Developed an EOG-controlled mouse HCI prototype for BME 2024 National Competition.',
+      },
+    ],
+    tags: ['PyTorch', 'SAM2', 'Biomedical Signals', 'EOG HCI', 'MATLAB'],
+  },
+  // TODO: 本科
+  {
+    id: 'edu-bachelor',
+    type: 'education',
+    period: '2021 — 2024',
+    isTemplate: false,
     role: {
       zh: '生物医学工程 / 医学影像与信号处理方向（待补充学位与院校）',
       en: 'Biomedical Engineering · Medical AI & Biosignals (Template)',
     },
     organization: {
-      zh: '请填写你的毕业院校与学院',
-      en: 'Your University & Department',
+      zh: '东南大学 / 生物科学与医学工程学院',
+      en: 'Southeast University / School of Biomedical Engineering',
     },
-    location: { zh: '中国', en: 'China' },
+    location: { zh: '中国 · 江苏 · 南京', en: 'China · Jiangsu · Nanjing' },
     summary: {
       zh: '围绕超声病灶分割（SAM / SAM2 微调适配）、多导联生理信号自动睡眠分期及眼电信号（EOG）人机交互展开研究与竞赛实践。',
       en: 'Focused on ultrasound lesion segmentation (SAM/SAM2 adaptation), physiological sleep scoring, and EOG-based HCI.',
