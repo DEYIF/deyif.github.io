@@ -37,7 +37,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: DEYIF/T-Soldier-Reborn
-          ref: c056acf3a90a30b0f73629143e50abed723ea1d2
+          ref: 9462447b8720aa2806ed9498bce25e4b15ec8bc9
           path: game-source
           persist-credentials: false
 
