@@ -30,8 +30,8 @@ export const PROJECTS: ProjectItem[] = [
     year: '2026',
     highlight: true,
     summary: {
-      zh: '俯视角 3D 黏土动作冒险。用一把拖把对付污泥怪、操控齿轮，沿复生管道找出通往大厅的捷径。',
-      en: 'A top-down adventure in a 3D clay castle. Wield a mop to fend off sludge monsters, jam gears and find a shortcut back to the hall.',
+      zh: '俯视角 3D 黏土动作冒险。探索 110 个房间，组合使用 13 种工具与升级，挑战 8 位首领，再从熟悉的房间里找到新路。',
+      en: 'A top-down adventure in a 3D clay castle. Explore 110 rooms, combine 13 tools and upgrades, face eight bosses and uncover new paths through familiar places.',
     },
     tech: CASTLE_NIGHT_SHIFT.techStack,
     repoUrl: CASTLE_NIGHT_SHIFT.repoUrl,

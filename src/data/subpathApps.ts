@@ -22,8 +22,8 @@ export const CASTLE_NIGHT_SHIFT: SubpathApp = {
   badge: { zh: '动作解谜 · 桌面键鼠', en: 'Action puzzle · Keyboard & mouse' },
   techStack: ['Three.js', 'React Three Fiber', 'Web Audio', 'TypeScript'],
   description: {
-    zh: '勇者刚走，复生管道就堵了。扮演夜班清洁工桶仔，穿过六个相连的区域，用拖把吸起紫胶，再甩到机关上，救回被困的工友。',
-    en: 'The hero has left, and the revival pipes are clogged. Take the night shift as the castle janitor. Explore six connected areas, soak up purple goo with your mop and fling it at machinery to rescue your coworkers.',
+    zh: '勇者刚走，工友的名字就开始从花名册上消失。扮演夜班清洁工桶仔，带着拖把探索九个相连的区域，给机关铺水通电，在天亮前把工友们带回来。',
+    en: 'The hero has gone home, and names are vanishing from the staff roster. Take the night shift as the castle janitor. Explore nine connected districts, lay trails of water to power machinery, and bring your coworkers home before dawn.',
   },
   status: 'live',
   featured: true,

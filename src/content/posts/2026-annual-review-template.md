@@ -23,7 +23,7 @@ summaryEn: "A clean Markdown starter template for publishing annual reviews, tec
 | 领域 | 2026 完成度 | 备注 |
 | --- | --- | --- |
 | 个人网站 v2 | ✅ 已上线 | Bento 网格 + 双语 + 子路径导航 |
-| [魔王城夜班](https://deyif.github.io/castle-night-shift/) | ✅ Demo 完成 | 六个相连的区域，拖把解谜与战斗 |
+| [魔王城夜班](https://deyif.github.io/castle-night-shift/) | ✅ 九区试玩版上线 | 110 个房间，拖把解谜与战斗 |
 | 2026 Steam 回顾 | 📝 待补充 | 可把本地 `steam游戏.png` 放进 `public/img/` 引用 |
 
 ## 如何使用这个博客区？
