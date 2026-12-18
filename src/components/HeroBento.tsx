@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { PROFILE } from '../data/profile';
+import { CASTLE_NIGHT_SHIFT } from '../data/subpathApps';
 import { BentoCard } from './BentoCard';
 
 interface HeroBentoProps {
@@ -80,13 +81,13 @@ export const HeroBento: React.FC<HeroBentoProps> = ({ onOpenWechat }) => {
             </div>
 
             <a
-              href="https://deyif.github.io/T-Soldier-Reborn/"
+              href={CASTLE_NIGHT_SHIFT.url}
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-xl bg-zinc-900 px-4 py-2 text-xs font-semibold text-white transition-all hover:bg-emerald-600 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-emerald-400"
             >
               <Compass className="h-3.5 w-3.5" />
-              <span>{t({ zh: '立刻试玩 T-Soldier Reborn', en: 'Play T-Soldier Reborn' })}</span>
+              <span>{t({ zh: '试玩《魔王城夜班》', en: 'Play Castle Night Shift' })}</span>
               <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
           </div>

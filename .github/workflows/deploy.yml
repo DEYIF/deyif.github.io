@@ -33,6 +33,21 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Check out the tested Castle Night Shift release
+        uses: actions/checkout@v4
+        with:
+          repository: DEYIF/T-Soldier-Reborn
+          ref: bd4cce986d501ec07e9a9305629abf1a75333fae
+          path: game-source
+          persist-credentials: false
+
+      - name: Build Castle Night Shift under its own URL
+        working-directory: game-source
+        run: |
+          npm ci
+          npm run build
+          cp -R dist ../dist/castle-night-shift
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 

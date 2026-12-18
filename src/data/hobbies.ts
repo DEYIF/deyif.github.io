@@ -1,4 +1,5 @@
 import type { LocalizedText } from './profile';
+import { CASTLE_NIGHT_SHIFT } from './subpathApps';
 
 export interface HobbyItem {
   id: string;
@@ -21,14 +22,14 @@ export const HOBBIES: HobbyItem[] = [
     title: { zh: '电子游戏与独立开发', en: 'Gaming & Indie Dev' },
     subtitle: { zh: '塞尔达 · 箱庭冒险 · 动作手感控', en: 'Zelda · Diorama Worlds · Game Feel' },
     description: {
-      zh: '热爱任天堂式箱庭探索、独立动作游戏与机制脑洞。从 Steam 重度玩家到自己动手把 2022 年的 Qt 小游戏翻新成 3D 黏土世界，享受「好玩」被亲手做出来的瞬间。',
-      en: 'Big fan of tactile action-adventures and miniature diorama worlds. Playing games naturally led me to build them—from Qt 2D demos to Three.js clay worlds.',
+      zh: '最喜欢拿到新能力后，突然想起几个小时前路过的那扇门。自己做游戏时，也总想给熟悉的房间藏一条意想不到的路。',
+      en: 'I love picking up an ability and suddenly remembering a door I passed hours ago. When I make games, I try to hide unexpected paths in familiar rooms.',
     },
     highlights: ['Zelda: Link’s Awakening', 'Tunic', 'Hades', 'Godot / R3F'],
     accentColor: 'emerald',
     link: {
-      label: { zh: '试玩 T-Soldier Reborn', en: 'Play T-Soldier Reborn' },
-      url: 'https://deyif.github.io/T-Soldier-Reborn/',
+      label: { zh: '试玩《魔王城夜班》', en: 'Play Castle Night Shift' },
+      url: CASTLE_NIGHT_SHIFT.url,
     },
   },
   {

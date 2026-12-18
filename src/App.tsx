@@ -11,6 +11,7 @@ import { HobbiesSection } from './components/HobbiesSection';
 import { WritingSection } from './components/WritingSection';
 import { WechatModal } from './components/WechatModal';
 import { PROFILE } from './data/profile';
+import { CASTLE_NIGHT_SHIFT } from './data/subpathApps';
 
 const MainContent: React.FC = () => {
   const { t } = useApp();
@@ -74,10 +75,10 @@ const MainContent: React.FC = () => {
           <p className="font-mono text-[11px]">
             deyif.github.io ·{' '}
             <a
-              href="https://deyif.github.io/T-Soldier-Reborn/"
+              href={CASTLE_NIGHT_SHIFT.url}
               className="text-emerald-600 hover:underline dark:text-emerald-400"
             >
-              /T-Soldier-Reborn/
+              {CASTLE_NIGHT_SHIFT.subpath}
             </a>
           </p>
         </div>

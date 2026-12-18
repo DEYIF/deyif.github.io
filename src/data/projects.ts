@@ -1,15 +1,16 @@
 import type { LocalizedText } from './profile';
+import { CASTLE_NIGHT_SHIFT, T_SOLDIER } from './subpathApps';
 
 export type ProjectCategory = 'all' | 'ai' | 'medical' | 'games';
 
 export interface ProjectItem {
   id: string;
-  title: string;
+  title: string | LocalizedText;
   category: Exclude<ProjectCategory, 'all'>;
   year: string;
   summary: LocalizedText;
   tech: string[];
-  repoUrl: string;
+  repoUrl?: string;
   liveUrl?: string;
   highlight?: boolean;
 }
@@ -23,18 +24,18 @@ export const PROJECT_CATEGORIES: { id: ProjectCategory; label: LocalizedText }[]
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: 't-soldier-reborn',
-    title: 'T-Soldier-Reborn',
+    id: CASTLE_NIGHT_SHIFT.id,
+    title: CASTLE_NIGHT_SHIFT.name,
     category: 'games',
     year: '2026',
     highlight: true,
     summary: {
-      zh: '基于 Three.js + R3F 的 3D 俯视角黏土小人动作冒险游戏重构，支持多关卡主题与扩展配置。',
-      en: '3D top-down clay diorama remake of T-Soldier using Three.js & R3F with extensible level configs.',
+      zh: '俯视角 3D 黏土动作冒险。用一把拖把对付污泥怪、操控齿轮，沿复生管道找出通往大厅的捷径。',
+      en: 'A top-down adventure in a 3D clay castle. Wield a mop to fend off sludge monsters, jam gears and find a shortcut back to the hall.',
     },
-    tech: ['Three.js', 'R3F', 'TypeScript', 'Zustand'],
-    repoUrl: 'https://github.com/DEYIF/T-Soldier-Reborn',
-    liveUrl: 'https://deyif.github.io/T-Soldier-Reborn/',
+    tech: CASTLE_NIGHT_SHIFT.techStack,
+    repoUrl: CASTLE_NIGHT_SHIFT.repoUrl,
+    liveUrl: CASTLE_NIGHT_SHIFT.url,
   },
   {
     id: 'bubbles',
@@ -136,17 +137,17 @@ export const PROJECTS: ProjectItem[] = [
     repoUrl: 'https://github.com/DEYIF/dsh-superagent-dyf',
   },
   {
-    id: 't-soldier-legacy',
+    id: T_SOLDIER.id,
     title: 'T-Soldier (2022 Qt)',
     category: 'games',
     year: '2022',
     summary: {
-      zh: '2022 年夏天用 C++ 和 Qt 完成的第一款 2D 俯视角地牢动作 Demo，本次重制的灵感原点。',
-      en: 'First 2D top-down Zelda-like game demo written in C++ & Qt in summer 2022.',
+      zh: '2022 年夏天用 C++ 和 Qt 开发的 2D 俯视角地牢动作游戏原型。',
+      en: 'A 2D top-down dungeon crawler I prototyped in C++ and Qt in the summer of 2022.',
     },
     tech: ['C++', 'Qt', '2D Game'],
-    repoUrl: 'https://github.com/DEYIF/T-Soldier',
-    liveUrl: 'https://deyif.github.io/T-Soldier/',
+    repoUrl: T_SOLDIER.repoUrl,
+    liveUrl: T_SOLDIER.url,
   },
   {
     id: 'platform-game',

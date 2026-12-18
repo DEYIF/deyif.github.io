@@ -65,7 +65,7 @@ export const ProjectsSection: React.FC = () => {
                 </div>
 
                 <h3 className="text-base font-bold tracking-tight text-zinc-900 dark:text-zinc-50">
-                  {project.title}
+                  {t(project.title)}
                 </h3>
 
                 <p className="text-xs leading-relaxed text-zinc-600 dark:text-zinc-300 sm:text-[13px]">
@@ -86,15 +86,17 @@ export const ProjectsSection: React.FC = () => {
                 </div>
 
                 <div className="flex items-center gap-3 border-t border-zinc-200/70 pt-3 text-xs font-medium dark:border-zinc-800/70">
-                  <a
-                    href={project.repoUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="inline-flex items-center gap-1 text-zinc-700 transition-colors hover:text-emerald-600 dark:text-zinc-300 dark:hover:text-emerald-400"
-                  >
-                    <span>GitHub</span>
-                    <ArrowUpRight className="h-3.5 w-3.5" />
-                  </a>
+                  {project.repoUrl && (
+                    <a
+                      href={project.repoUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-1 text-zinc-700 transition-colors hover:text-emerald-600 dark:text-zinc-300 dark:hover:text-emerald-400"
+                    >
+                      <span>GitHub</span>
+                      <ArrowUpRight className="h-3.5 w-3.5" />
+                    </a>
+                  )}
                   {project.liveUrl && (
                     <a
                       href={project.liveUrl}

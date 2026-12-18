@@ -50,8 +50,8 @@ export const PROFILE = {
     en: 'AI Algorithm & Application Engineer · Biomedical Engineering · Indie Game & Creative Maker',
   },
   bio: {
-    zh: '游走于 AI 智能体系统、医学影像分割与交互式 Web 体验之间。喜欢把天马行空的想法落地成真正能用、能玩、好看的作品——从 2022 年用 C++/Qt 手搓第一款 2D 塞尔达风小游戏，到如今用 Three.js 重构 3D 黏土箱庭世界。',
-    en: 'Working at the intersection of AI agent systems, medical image segmentation, and tactile web experiences. I love turning ideas into things people can actually use and play—from hand-coding my first 2D Zelda-like game in C++/Qt in 2022 to rebuilding it as a 3D clay diorama in Three.js.',
+    zh: '游走于 AI 智能体系统、医学影像分割与交互式 Web 体验之间。业余时间喜欢做独立游戏。最近在用 Three.js 搭一座黏土魔王城，让夜班清洁工拿着拖把去冒险。',
+    en: 'I work on AI agents, medical image segmentation and interactive web experiences. In my spare time I make indie games. Lately I’ve been building a clay castle in Three.js for a night janitor armed with a mop.',
   },
   email: 'deyif163@outlook.com',
   links: {
@@ -66,8 +66,8 @@ export const PROFILE = {
       label: { zh: 'GitHub 开源/探索仓库', en: 'GitHub Repositories' },
     },
     {
-      value: '2022→2026',
-      label: { zh: 'T-Soldier 跨代重构', en: 'T-Soldier Evolution' },
+      value: '3D',
+      label: { zh: '黏土箱庭开发', en: 'Clay Dioramas' },
     },
     {
       value: 'AI × Med × Game',

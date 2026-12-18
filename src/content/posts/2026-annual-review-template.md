@@ -15,7 +15,7 @@ summaryEn: "A clean Markdown starter template for publishing annual reviews, tec
 ## 这一年的关键词
 
 1. **AI Agent 工程化**：从零散的脚本走向有记忆、会主动触发的智能体系统（`dsh-kairos`、`Bubbles`）。
-2. **创意与好玩**：做了 `gta6-life-hud` 摄影二创工具，把个人网站和 `T-Soldier` 全部重构翻新。
+2. **创意与好玩**：做了 `gta6-life-hud` 摄影二创工具，翻新了个人网站，还做了一款让清洁工当主角的游戏。
 3. **生活与热爱**：游戏、音乐、镜头里的日常瞬间。
 
 ## 年度清单示例
@@ -23,7 +23,7 @@ summaryEn: "A clean Markdown starter template for publishing annual reviews, tec
 | 领域 | 2026 完成度 | 备注 |
 | --- | --- | --- |
 | 个人网站 v2 | ✅ 已上线 | Bento 网格 + 双语 + 子路径导航 |
-| T-Soldier Reborn | ✅ Demo 完成 | 3D 黏土箱庭 + 2 套主题关卡 |
+| [魔王城夜班](https://deyif.github.io/castle-night-shift/) | ✅ Demo 完成 | 六个相连的区域，拖把解谜与战斗 |
 | 2026 Steam 回顾 | 📝 待补充 | 可把本地 `steam游戏.png` 放进 `public/img/` 引用 |
 
 ## 如何使用这个博客区？

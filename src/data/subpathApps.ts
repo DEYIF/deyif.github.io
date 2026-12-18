@@ -5,7 +5,7 @@ export interface SubpathApp {
   name: LocalizedText;
   subpath: string;
   url: string;
-  repoUrl: string;
+  repoUrl?: string;
   badge: LocalizedText;
   techStack: string[];
   description: LocalizedText;
@@ -14,6 +14,38 @@ export interface SubpathApp {
   accent: 'emerald' | 'amber' | 'indigo' | 'rose';
 }
 
+export const CASTLE_NIGHT_SHIFT: SubpathApp = {
+  id: 'castle-night-shift',
+  name: { zh: '魔王城夜班', en: 'Castle Night Shift' },
+  subpath: '/castle-night-shift/',
+  url: 'https://deyif.github.io/castle-night-shift/',
+  badge: { zh: '动作解谜 · 桌面键鼠', en: 'Action puzzle · Keyboard & mouse' },
+  techStack: ['Three.js', 'React Three Fiber', 'Web Audio', 'TypeScript'],
+  description: {
+    zh: '勇者刚走，复生管道就堵了。扮演夜班清洁工桶仔，穿过六个相连的区域，用拖把吸起紫胶，再甩到机关上，救回被困的工友。',
+    en: 'The hero has left, and the revival pipes are clogged. Take the night shift as the castle janitor. Explore six connected areas, soak up purple goo with your mop and fling it at machinery to rescue your coworkers.',
+  },
+  status: 'live',
+  featured: true,
+  accent: 'emerald',
+};
+
+export const T_SOLDIER: SubpathApp = {
+  id: 't-soldier-2022',
+  name: { zh: 'T-Soldier', en: 'T-Soldier' },
+  subpath: '/T-Soldier/',
+  url: 'https://deyif.github.io/T-Soldier/',
+  repoUrl: 'https://github.com/DEYIF/T-Soldier',
+  badge: { zh: '2022 · 2D 地牢冒险', en: '2022 · 2D dungeon adventure' },
+  techStack: ['C++', 'Qt', '2D Tilemap'],
+  description: {
+    zh: '2022 年夏天用 C++ 和 Qt 做的俯视角地牢冒险。打败怪物后，还得把战场打扫干净才能救出马琳公主。',
+    en: 'A top-down dungeon adventure I built in C++ and Qt in the summer of 2022. Defeat the monsters and clean up the battlefield to rescue Princess Marine.',
+  },
+  status: 'archive',
+  accent: 'amber',
+};
+
 /**
  * 挂载在 https://deyif.github.io/<subpath>/ 下的上线项目注册表
  * -------------------------------------------------------------------------
@@ -21,43 +53,8 @@ export interface SubpathApp {
  * 只需在此数组中添加一条配置即可自动在主站「在线子路径项目」Bento 区上线！
  */
 export const SUBPATH_APPS: SubpathApp[] = [
-  {
-    id: 't-soldier-reborn',
-    name: {
-      zh: 'T-Soldier Reborn（T字军战士 · 3D 重制版）',
-      en: 'T-Soldier Reborn (3D Clay Remake)',
-    },
-    subpath: '/T-Soldier-Reborn/',
-    url: 'https://deyif.github.io/T-Soldier-Reborn/',
-    repoUrl: 'https://github.com/DEYIF/T-Soldier-Reborn',
-    badge: { zh: '3D 黏土箱庭 Demo · 可在线试玩', en: '3D Clay Diorama · Playable' },
-    techStack: ['Three.js', 'React Three Fiber', 'Zustand', 'Web Audio', 'TypeScript'],
-    description: {
-      zh: '2022 年 C++/Qt 初代小游戏的 2026 年 3D 黏土微缩世界全面重制。支持平滑 360° 移动、Space 翻滚闪避、大师剑/古代兵装枪/清洁拖把三武器手感、战争迷雾与双主题关卡。',
-      en: 'A 2026 3D miniature clay diorama remake of my 2022 C++/Qt game. Features 360° movement, dodge rolls, Master Sword / Blue Spear / Hero Mop combat, fog of war, and multi-theme levels.',
-    },
-    status: 'live',
-    featured: true,
-    accent: 'emerald',
-  },
-  {
-    id: 't-soldier-2022',
-    name: {
-      zh: 'T-Soldier (2022 C++/Qt 初代纪念版)',
-      en: 'T-Soldier (2022 C++/Qt Original)',
-    },
-    subpath: '/T-Soldier/',
-    url: 'https://deyif.github.io/T-Soldier/',
-    repoUrl: 'https://github.com/DEYIF/T-Soldier',
-    badge: { zh: '2022 初代归档', en: '2022 Archive' },
-    techStack: ['C++', 'Qt', '2D Tilemap'],
-    description: {
-      zh: '大学时期用 C++ 和 Qt 从零手搓的第一款 2D 俯视角塞尔达风冒险 Demo——打败怪物后必须用拖把扫干净才能拯救马琳公主的经典梗就诞生于此。',
-      en: 'My very first game built from scratch in C++ & Qt during summer 2022—where the signature "sweep defeated monsters with a mop to rescue Princess Marine" mechanic began.',
-    },
-    status: 'archive',
-    accent: 'amber',
-  },
+  CASTLE_NIGHT_SHIFT,
+  T_SOLDIER,
   /*
    * 示例：未来要挂载更多子路径项目时，按如下格式取消注释并填写即可：
    * {

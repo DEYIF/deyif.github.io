@@ -99,21 +99,23 @@ export const SubpathAppsSection: React.FC = () => {
                       <Globe className="h-3.5 w-3.5" />
                       <span>
                         {app.status === 'live'
-                          ? t({ zh: '打开在线应用', en: 'Launch App' })
+                          ? t({ zh: '在线试玩', en: 'Play now' })
                           : t({ zh: '访问历史页面', en: 'Visit Archive' })}
                       </span>
                       <ArrowUpRight className="h-3.5 w-3.5" />
                     </a>
 
-                    <a
-                      href={app.repoUrl}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-300/80 bg-white/70 px-3.5 py-2 text-xs font-medium text-zinc-700 transition-colors hover:border-zinc-500 dark:border-zinc-700 dark:bg-zinc-800/60 dark:text-zinc-200 dark:hover:border-zinc-500"
-                    >
-                      <span>GitHub</span>
-                      <ArrowUpRight className="h-3.5 w-3.5 opacity-60" />
-                    </a>
+                    {app.repoUrl && (
+                      <a
+                        href={app.repoUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1.5 rounded-xl border border-zinc-300/80 bg-white/70 px-3.5 py-2 text-xs font-medium text-zinc-700 transition-colors hover:border-zinc-500 dark:border-zinc-700 dark:bg-zinc-800/60 dark:text-zinc-200 dark:hover:border-zinc-500"
+                      >
+                        <span>GitHub</span>
+                        <ArrowUpRight className="h-3.5 w-3.5 opacity-60" />
+                      </a>
+                    )}
                   </div>
                 </div>
               </div>
